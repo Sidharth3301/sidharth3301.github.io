@@ -35,6 +35,15 @@ Before that, I was a research assistant at [DFKI](https://www.dfki.de/en/web/res
   <a href="https://www.linkedin.com/in/sidharthnair37"><i class="fab fa-linkedin"></i> LinkedIn</a>
 </div>
 
+<div class="affiliations">
+  <a class="affil" href="https://www.bits-pilani.ac.in/"><span class="affil-logo"><img src="{{ '/assets/img/logos/bits.png' | relative_url }}" alt="BITS Pilani logo"></span><span class="affil-name">BITS Pilani</span><span class="affil-date">2019 – 2023</span></a>
+  <a class="affil" href="https://ece.iisc.ac.in/"><span class="affil-logo"><img src="{{ '/assets/img/logos/iisc.png' | relative_url }}" alt="IISc logo"></span><span class="affil-name">IISc Bangalore</span><span class="affil-date">2022</span></a>
+  <a class="affil" href="https://www.uni-saarland.de/"><span class="affil-logo"><img src="{{ '/assets/img/logos/saarland.png' | relative_url }}" alt="Saarland University logo"></span><span class="affil-name">Saarland University</span><span class="affil-date">2023 – now</span></a>
+  <a class="affil" href="https://www.dfki.de/"><span class="affil-logo"><img src="{{ '/assets/img/logos/dfki.png' | relative_url }}" alt="DFKI logo"></span><span class="affil-name">DFKI</span><span class="affil-date">2024 – 2026</span></a>
+  <a class="affil" href="https://www.mpi-inf.mpg.de/departments/visual-computing-and-artificial-intelligence"><span class="affil-logo"><img src="{{ '/assets/img/logos/mpi.svg' | relative_url }}" alt="MPI for Informatics logo"></span><span class="affil-name">MPI Informatics</span><span class="affil-date">2025 – now</span></a>
+  <a class="affil" href="https://www.qoves.com/"><span class="affil-logo"><img src="{{ '/assets/img/logos/qoves.png' | relative_url }}" alt="Qoves logo"></span><span class="affil-name">Qoves</span><span class="affil-date">2026 – now</span></a>
+</div>
+
 ## research focus
 
 <div class="research-interests-grid">
