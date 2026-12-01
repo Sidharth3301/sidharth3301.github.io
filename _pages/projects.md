@@ -2,9 +2,9 @@
 layout: page
 title: projects
 permalink: /projects/
-description: 
+description: Research and engineering projects, physics and embodied AI first.
 nav: true
-# display_categories: [course]
+display_categories: [physics & embodied ai, graphics & 3d, other research]
 horizontal: false
 ---
 

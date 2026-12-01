@@ -1,33 +1,62 @@
 ---
 ---
 
+@unpublished{nair2026solesense,
+  author       = {Nair, Sidharth S. and Alvarado, Eduardo and Ponton, Jose Luis and Theobalt, Christian},
+  title        = {SoleSense: Insole-guided Stability for Diffusion-driven Characters},
+  note         = {Manuscript under review},
+  abbr         = {Under Review},
+  year         = {2026},
+  selected     = {true},
+  abstract     = {A differentiable balance objective, based on the divergent component of motion, that steers a frozen physics-based diffusion controller towards dynamically stable motion at inference time. The support point for the guidance comes from a predictor of per-foot ground reaction force and centre of pressure, trained on SoleSim, a dataset pairing real insole signals with physics-tracked motion, so insoles are needed only for training. In paired push-recovery evaluations, guidance raises survival by 6 to 10 percentage points when standing and by 9 to 17 in dynamic walking.}
+}
+
+@inproceedings{cheema2026fatigue,
+  author       = {Cheema, Noshaba and Nair, Sidharth S. and Theobalt, Christian and Slusallek, Philipp},
+  title        = {Fatigue++: Spatial Resolution in Fatigue Models for Physics-Based Characters},
+  booktitle    = {ACM SIGGRAPH Conference on Motion, Interaction and Games (MIG)},
+  abbr         = {MIG},
+  year         = {2026},
+  selected     = {true}
+}
+
+@techreport{gaur2026dualview,
+  author       = {Gaur, Arihant and Grover, Ankit and Kumar, Kshitij and Nair, Sidharth},
+  title        = {Dual-View Frame Selection for Egocentric Long-Video Question Answering},
+  institution  = {Wearable AI Grand Challenge, EgoLongQA Track (4th place, Large Model Division), ECCV Workshops},
+  abbr         = {ECCV-W},
+  year         = {2026},
+  website      = {https://gaurarihant.github.io/waw26/},
+  selected     = {true},
+  pdf          = {https://gaurarihant.github.io/waw26/assets/dual-view-frame-selection.pdf},
+  code         = {https://github.com/Agrover112/wearable-ai-eccv/tree/longa-release},
+  abstract     = {A training-free dual-view method for long egocentric video QA. A uniform branch samples the complete timeline while a query-conditioned branch retrieves question-relevant evidence with local temporal context; a vision-language model decodes both views independently and late fusion resolves disagreements. Authors listed alphabetically.}
+}
+
 @inproceedings{kadir2025auditcopilot,
-  author       = {Kadir, Md Abdul and Nair, Sidharth S. and Vasu, S. S. M. and Sonntag, Daniel},
+  author       = {Kadir, Md Abdul and Vasu, Sai Suresh Macharla and Nair, Sidharth S. and Sonntag, Daniel},
   title        = {AuditCopilot: Leveraging LLMs for Fraud Detection in Double-Entry Bookkeeping},
   booktitle    = {NeurIPS 2025 Workshop on Generative AI in Finance},
-  abbr         = {NeurIPS Workshop},
+  abbr         = {NeurIPS-W},
   year         = {2025},
   arxiv        = {2512.02726},
   pdf          = {https://arxiv.org/pdf/2512.02726},
-  selected     = {true},
-  abstract     = {AuditCopilot is a hybrid LLM-driven anomaly detection system for accounting data, combining learned anomaly scoring with rule-based audit logic and natural language explanations for model decisions.}
+  website      = {https://auditcopilot.netlify.app},
+  abstract     = {A hybrid system that gives LLMs rule-based audit test flags and tree-based outlier scores to flag anomalous journal entries in double-entry bookkeeping, with natural-language explanations and a user study with auditors. Second and third authors contributed equally.}
 }
 
 @inproceedings{sankar2023,
-  author          =   {Sankar, RS Prasobh and Nair, Sidharth and Doshi, Siddhant and Chepuri, Sundeep Prabhakar},
+  author       = {Sankar, R. S. Prasobh and Nair, Sidharth and Doshi, Siddhant and Chepuri, Sundeep Prabhakar},
   title        = {Learning to Precode for Integrated Sensing and Communication Systems},
-booktitle    = {31st European Signal Processing Conference, Helsinki, Finland},
+  booktitle    = {31st European Signal Processing Conference (EUSIPCO)},
   pages        = {695--699},
   publisher    = {{IEEE}},
-  abbr = {EUSIPCO},
-  abstract = {In this paper, we present an unsupervised learning neural model to design transmit precoders for integrated sensing and communication (ISAC) systems to maximize the worst-case target illumination power while ensuring a minimum signal-to-interference-plus-noise ratio (SINR) for all the users. The problem of learning transmit precoders from uplink pilots and echoes can be viewed as a parameterized function estimation problem and we propose to learn this function using a neural network model. To learn the neural network parameters, we develop a novel loss function based on the first-order optimality conditions to incorporate the SINR and power constraints. Through numerical simulations, we demonstrate that the proposed method outperforms traditional optimization-based methods in presence of channel estimation errors while incurring lesser computational complexity and generalizing well across different channel conditions that were not shown during training."},
-  arxiv = {2303.06381},
+  abbr         = {EUSIPCO},
+  abstract     = {In this paper, we present an unsupervised learning neural model to design transmit precoders for integrated sensing and communication (ISAC) systems to maximize the worst-case target illumination power while ensuring a minimum signal-to-interference-plus-noise ratio (SINR) for all the users. The problem of learning transmit precoders from uplink pilots and echoes can be viewed as a parameterized function estimation problem and we propose to learn this function using a neural network model. To learn the neural network parameters, we develop a novel loss function based on the first-order optimality conditions to incorporate the SINR and power constraints. Through numerical simulations, we demonstrate that the proposed method outperforms traditional optimization-based methods in presence of channel estimation errors while incurring lesser computational complexity and generalizing well across different channel conditions that were not shown during training.},
+  arxiv        = {2303.06381},
   year         = {2023},
   url          = {https://doi.org/10.23919/EUSIPCO58844.2023.10289770},
   doi          = {10.23919/EUSIPCO58844.2023.10289770},
   code         = {https://github.com/Sidharth3301/ris_isac_mlp},
-  selected     = {true},
-  timestamp    = {Mon, 06 Nov 2023 13:24:40 +0100},
-  biburl       = {https://dblp.org/rec/conf/eusipco/SankarNDC23.bib},
-  bibsource    = {dblp computer science bibliography, https://dblp.org}
+  selected     = {false}
 }

@@ -1,18 +1,20 @@
 ---
 layout: page
 title: DittoRenderer
-description: A custom ray-tracing renderer with global illumination, reflections, shadows, and a rendered competition scene.
+description: BVH-accelerated physically based path tracer in C++, with a rendering competition scene.
 img: assets/img/rc_low.jpeg
-importance: 3
-category: graphics
+importance: 5
+category: graphics & 3d
 github: https://github.com/Sidharth3301/DittoRenderer
 ---
 
-DittoRenderer is a custom ray-tracing renderer developed as part of the Computer Graphics course at Saarland University. The renderer supports area lights, shading normals, alpha masking, thin-lens cameras, reflections, shadows, and global illumination.
+DittoRenderer is a physically based renderer written from scratch in C++ for the Computer Graphics course at Saarland University (Oct 2023 to Feb 2024). It is a BVH-accelerated path tracer with microfacet materials, area and environment lighting, thin-lens depth of field, and OIDN denoising.
 
-We also created a custom scene render for the Rendering Competition organized by the [Computer Graphics group](https://graphics.cg.uni-saarland.de/courses/cg1-2023/index.html). Visit the project [page](https://bakhtiardev.github.io/mystic-hollow/) for more details.
+We also rendered a custom scene for the Rendering Competition organised by the [Computer Graphics group](https://graphics.cg.uni-saarland.de/courses/cg1-2023/index.html). See the [project page](https://bakhtiardev.github.io/mystic-hollow/) for more.
+
+{% include figure.html path="assets/img/rc_low.jpeg" class="img-fluid rounded z-depth-1" %}
 
 [Code](https://github.com/Sidharth3301/DittoRenderer){: class="btn btn-sm z-depth-0" }
 [Project page](https://bakhtiardev.github.io/mystic-hollow/){: class="btn btn-sm z-depth-0" }
 
-**Topics:** computer graphics, ray tracing, physically based rendering, simulation.
+**Topics:** physically based rendering, path tracing, Monte Carlo integration, C++.

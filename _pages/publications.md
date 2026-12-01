@@ -2,8 +2,8 @@
 layout: page
 permalink: /publications/
 title: publications
-description: 
-years: [2025, 2023]
+description: Publications, manuscripts, and technical reports.
+years: [2026, 2025, 2023]
 nav: true
 ---
 <!-- _pages/publications.md -->

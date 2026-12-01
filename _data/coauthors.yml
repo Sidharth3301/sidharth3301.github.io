@@ -1,18 +1,19 @@
-"Adams":
-  - firstname: ["Edwin", "E.", "E. P.", "Edwin Plimpton"]
-    url: https://en.wikipedia.org/wiki/Edwin_Plimpton_Adams
+"Theobalt":
+  - firstname: ["Christian", "C."]
+    url: https://people.mpi-inf.mpg.de/~theobalt/
 
-"Podolsky":
-  - firstname: ["Boris", "B.", "B. Y.", "Boris Yakovlevich"]
-    url: https://en.wikipedia.org/wiki/Boris_Podolsky
+"Alvarado":
+  - firstname: ["Eduardo", "E."]
+    url: https://edualvarado.com/
 
-"Rosen":
-  - firstname: ["Nathan", "N."]
-    url: https://en.wikipedia.org/wiki/Nathan_Rosen
+"Chepuri":
+  - firstname: ["Sundeep Prabhakar", "Sundeep P.", "S. P.", "Sundeep"]
+    url: https://ece.iisc.ac.in/~spchepuri/
 
-"Bach": 
-  - firstname: ["Johann Sebastian", "J. S."]
-    url: https://en.wikipedia.org/wiki/Johann_Sebastian_Bach
+"Slusallek":
+  - firstname: ["Philipp", "P."]
+    url: https://graphics.cg.uni-saarland.de/people/slusallek.html
 
-  - firstname: ["Carl Philipp Emanuel", "C. P. E."]
-    url: https://en.wikipedia.org/wiki/Carl_Philipp_Emanuel_Bach
+"Gaur":
+  - firstname: ["Arihant", "A."]
+    url: https://gaurarihant.github.io/

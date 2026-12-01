@@ -8,10 +8,10 @@ middle_name: S.
 last_name: Nair
 email: sidharthnair3301@gmail.com
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Machine learning researcher working on generative models, embodied AI, visual computing, and LLM-driven systems.
+  ML researcher working on physics-based AI, humanoid control, and generative models for motion. Open to research roles in robotics, embodied AI, and world models.
 footer_text: > 
-    Open to ML research and research engineering roles. Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a>.
-keywords: machine learning, visual computing, embodied ai, generative models, computer vision, llm systems, portfolio  # add your own keywords or leave empty
+    Open to research and research engineering roles in physics-based AI, robotics, embodied AI, and world models.
+keywords: physics-based ai, robotics, embodied ai, world models, humanoid control, character animation, diffusion models, motion generation, machine learning  # add your own keywords or leave empty
 
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon:  # the emoji used as the favicon
@@ -42,9 +42,9 @@ max_width: 800px
 # Open Graph & Schema.org
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
-serve_schema_org: false # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
+serve_schema_org: true # Include Schema.org in the HTML head
+og_image: assets/img/crop_2.jpg # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Social integration
@@ -70,7 +70,7 @@ stackoverflow_id: #your stackoverflow id
 rss_icon: false
 
 contact_note: >
-  Email is the best way to reach me.
+  I am looking for research and research engineering roles in physics-based AI, robotics, embodied AI, and world models. Email is the best way to reach me.
 
 google_analytics:  # your google-analytics ID (format: UA-XXXXXXXXX)
 google_site_verification:  # your google-site-verification ID (Google Search Console)
@@ -229,7 +229,7 @@ scholar:
 filtered_bibtex_keywords: [abbr, abstract, arxiv, bibtex_show, html, pdf, selected, supp, blog, code, poster, slides, website, preview]
 
 # Maximum number of authors to be shown for each publication (more authors are visible on click)
-max_author_limit: 3  # leave blank to always show all authors
+max_author_limit:  # leave blank to always show all authors
 more_authors_animation_delay: 10  # more authors are revealed on click using animation; smaller delay means faster animation
 
 

@@ -1,10 +1,10 @@
 ---
 layout: page
 title: SceneChat
-description: A modular LLM-based pipeline for converting natural language queries into 3D indoor scenes in Blender.
+description: LLM pipeline that turns room descriptions into structured layouts and text-to-3D assets, with iterative edits in Blender.
 img: assets/img/scenechat_method.png
-importance: 2
-category: project
+importance: 4
+category: graphics & 3d
 github: https://github.com/MayurDeshmukh10/scene-chat
 ---
 

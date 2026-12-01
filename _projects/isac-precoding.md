@@ -2,8 +2,8 @@
 layout: page
 title: Neural Precoding for ISAC
 description: Unsupervised neural precoding for integrated sensing and communication systems.
-importance: 4
-category: research
+importance: 7
+category: other research
 github: https://github.com/Sidharth3301/ris_isac_mlp
 ---
 
