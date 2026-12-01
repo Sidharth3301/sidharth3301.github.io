@@ -1,117 +1,117 @@
-# Source: ~/Documents/jobapps/cv/phd-cv/content.tex
+# Short web CV: one line per entry. The full CV lives in the PDF.
+# Quote any value that contains ": ".
 
 interests:
-  - label: Fields
-    text: Computer Vision, Computer Graphics, Robotics, Machine Learning
-  - label: Topics
-    text: Physics-based character control, generative models for motion and control, robot learning, embodied AI and world models
+  - icon: fas fa-walking
+    text: Physics-based character control
+  - icon: fas fa-wave-square
+    text: Generative models for motion and control
+  - icon: fas fa-robot
+    text: Robot learning and embodied AI
+  - icon: fas fa-globe
+    text: World models
+
+experience:
+  - title: Qoves
+    icon: fas fa-briefcase
+    role: Applied AI Intern
+    location: Remote
+    date: Aug 2026 – Present
+    summary: Moved production face-editing pipelines from API models to open-weight diffusion, and built a VLM-as-judge test bench that automates QA of the team's edits.
+  - title: Max Planck Institute for Informatics
+    icon: fas fa-flask
+    role: Master's Thesis (Theobalt, Alvarado)
+    location: Saarbrücken, Germany
+    date: Oct 2025 – Present
+    summary: Raised push-recovery survival by up to 17 points in dynamic walking by steering a frozen diffusion controller with a differentiable balance objective, learned from real insole data.
+  - title: German Research Center for AI (DFKI)
+    icon: fas fa-flask
+    role: Research Assistant (Sonntag, Kadir)
+    location: Saarbrücken, Germany
+    date: Jul 2024 – Mar 2026
+    summary: Co-built AuditCopilot, an LLM system that flags anomalous journal entries from audit-rule and outlier signals, published at a NeurIPS 2025 workshop.
+    links:
+      - icon: fas fa-globe
+        url: https://auditcopilot.netlify.app
+  - title: Indian Institute of Science (IISc)
+    icon: fas fa-flask
+    role: Bachelor's Thesis (Chepuri)
+    location: Bangalore, India
+    date: Jun 2022 – Dec 2022
+    summary: Beat semidefinite programming on sensing at far lower inference cost with an unsupervised neural precoder that generalised to areas 10× larger than training (EUSIPCO 2023).
 
 education:
   - title: Saarland University
+    icon: fas fa-graduation-cap
+    role: M.Sc. Visual Computing
     location: Saarbrücken, Germany
-    role: M.Sc. in Visual Computing
     date: Oct 2023 – Present
-    details:
-      - "Thesis: <em>SoleSense: Insole-guided Stability for Diffusion-driven Characters</em>, at MPI-INF (Advisors: Prof. Christian Theobalt, Dr. Eduardo Alvarado)"
-  - title: Birla Institute of Technology and Science (BITS) Pilani
+    summary: Thesis on balance guidance for diffusion-driven humanoids, at MPI-INF.
+  - title: BITS Pilani
+    icon: fas fa-graduation-cap
+    role: B.E. Electrical and Electronics Engineering
     location: Pilani, India
-    role: B.E. in Electrical and Electronics Engineering (CGPA 8.47/10)
     date: Aug 2019 – May 2023
-    details:
-      - "Thesis: <em>Learning-based Approaches towards Next-Generation Wireless Systems</em>, at IISc Bangalore (Advisor: Prof. Sundeep P. Chepuri) <a href=\"https://drive.google.com/file/d/1WogzAocDVH7rW2YYFCth7LGZyEKsxslT/view?usp=sharing\">[PDF]</a>"
-
-research:
-  - title: Max Planck Institute for Informatics, Visual Computing and AI
-    location: Saarbrücken, Germany
-    role: "Master's Thesis (Advisors: Prof. Christian Theobalt, Dr. Eduardo Alvarado)"
-    date: Oct 2025 – Present
-    topic: Biomechanical balance guidance (SoleSense)
-    details:
-      - Designed a differentiable balance objective, based on the divergent component of motion, that steers a frozen physics-based diffusion controller towards dynamically stable motion at inference time.
-      - Built SoleSim, a dataset pairing real insole signals with physics-tracked motion, by re-tracking existing insole recordings in simulation. Used it to train a predictor of per-foot ground reaction force and centre of pressure that supplies the guidance's support point, so insoles are needed only for training.
-      - "Designed a paired push-recovery evaluation: guidance raised survival by 6–10 percentage points when standing and by 9–17 in dynamic walking, with the clearest change in successful corrective stepping."
-  - title: German Research Center for AI (DFKI), Interactive Machine Learning
-    location: Saarbrücken, Germany
-    role: "Research Assistant (Supervisors: Prof. Daniel Sonntag, Md Abdul Kadir)"
-    date: Jul 2024 – Mar 2026
-    topic: LLM-assisted auditing (AuditCopilot)
-    details:
-      - "Co-developed a system that gives LLMs rule-based test flags and tree-based outlier scores to flag anomalous journal entries; ran the baseline experiments, built the web prototype, and led the design of a user study with auditors. <a href=\"https://auditcopilot.netlify.app\">[Website]</a>"
-      - In follow-up work, generated natural-language explanations of flagged entries by giving LLMs their Shapley attributions, and tested the explanations' faithfulness with counterfactual edits.
-  - title: Indian Institute of Science (IISc), Signal and Information Processing Lab
-    location: Bangalore, India
-    role: "Bachelor's Thesis (Advisor: Prof. Sundeep P. Chepuri)"
-    date: Jun 2022 – Dec 2022
-    topic: Learned ISAC precoding
-    details:
-      - Led the design and training of an unsupervised network that maps uplink pilots and radar echoes directly to transmit precoders, using a loss derived from the first-order optimality conditions of the design problem.
-      - Improved sensing performance over semidefinite programming on estimated channels at far lower inference complexity, met per-user SINR targets on average, and generalised to user-location areas about 10× larger than in training.
-
-industry:
-  - title: Qoves
-    location: Remote
-    role: Applied AI Intern
-    date: Aug 2026 – Present
-    details:
-      - Ported production facial editing pipelines from API-based models to open-weight diffusion models, with localised, identity-preserving edits that blend into the original without visible seams.
-      - Built a test bench from internal and external face datasets, curated with VLMs for coverage across ethnicity, gender and hairstyle, with a VLM-as-judge to evaluate the team's editing pipelines.
-      - "Used it for automated QA: caught failures such as boundary artefacts, colour drift in hair edits and resolution loss, fixed them, and helped improve the pipeline for combining multiple edits."
+    summary: CGPA 8.47/10, with a thesis on learned wireless systems at IISc Bangalore.
 
 projects:
-  - title: Dual-View Frame Selection for Egocentric Long-Video QA
-    links:
-      - name: Website
-        url: https://gaurarihant.github.io/waw26/
-    role: 4th place (Large Model Division), EgoLongQA Track, Wearable AI Grand Challenge, ECCV
+  - title: Egocentric Long-Video QA
+    icon: fas fa-video
     date: "2026"
-    details:
-      - Training-free frame selection for question answering over long egocentric videos with vision-language models; co-developed the approach and ran the evaluations (equal contribution).
+    summary: Placed 4th (Large Model Division) in the ECCV Wearable AI Challenge with training-free dual-view frame selection for VLMs.
+    links:
+      - icon: fas fa-globe
+        url: https://gaurarihant.github.io/waw26/
+      - icon: fab fa-github
+        url: https://github.com/Agrover112/wearable-ai-eccv/tree/longa-release
   - title: SceneChat
+    icon: fas fa-cube
+    date: "2024"
+    summary: Turned room descriptions into editable Blender scenes with an LLM pipeline for layouts and text-to-3D assets.
     links:
-      - name: Code
+      - icon: fab fa-github
         url: https://github.com/MayurDeshmukh10/scene-chat
-    role: Language-to-3D scene generation
-    date: Jul 2024 – Aug 2024
-    details:
-      - LLM pipeline that turns room descriptions into structured layouts and text-to-3D assets, with iterative natural-language edits in Blender.
   - title: DittoRenderer
+    icon: fas fa-lightbulb
+    date: 2023 – 2024
+    summary: Wrote a BVH-accelerated C++ path tracer with microfacet materials, depth of field and OIDN denoising.
     links:
-      - name: Code
+      - icon: fab fa-github
         url: https://github.com/Sidharth3301/DittoRenderer
-      - name: Website
+      - icon: fas fa-globe
         url: https://bakhtiardev.github.io/mystic-hollow/
-    role: Physically based renderer in C++
-    date: Oct 2023 – Feb 2024
-    details:
-      - BVH-accelerated path tracer with microfacet materials, area and environment lighting, depth of field and OIDN denoising.
 
 teaching:
-  - title: Saarland University
-    location: Saarbrücken, Germany
-    role: "Tutor, <a href=\"https://cms.sic.saarland/nnti_25/\">Neural Networks: Theory and Implementation</a>"
+  - title: Neural Networks, Theory and Implementation
+    icon: fas fa-chalkboard-teacher
+    role: Tutor, Saarland University
     date: WS 2025/26
+    summary: Designed assignments and taught weekly tutorials for 25+ students on deep networks and modern architectures.
+    links:
+      - icon: fas fa-globe
+        url: https://cms.sic.saarland/nnti_25/
 
 awards:
   - title: LOGML Summer School
+    icon: fas fa-award
     date: "2022"
-    text: "Selected participant at the London Geometry and Machine Learning summer school; research project on efficient graph attention. <a href=\"https://www.logml.ai/home-2022\">[Link]</a>"
-  - title: FSEV Concept Challenge, Formula Bharat
+    summary: Selected participant at the London Geometry and Machine Learning summer school.
+  - title: Formula Bharat FSEV Concept Challenge
+    icon: fas fa-trophy
     date: "2020"
-    text: "High Voltage and Accumulator Subsystem Lead for the BITS Pilani Formula Student EV team, which placed 1st overall. <a href=\"https://formulabharat.com/portfolio/fsev-concept-challenge-2020/\">[Link]</a> <a href=\"https://drive.google.com/file/d/1eYRbcBeYWXYZZ2_9-pPiwnLNy0eTaI27/view?usp=sharing\">[Certificate]</a>"
+    summary: Led the high-voltage and accumulator subsystem for the BITS Pilani EV team, which placed 1st overall.
   - title: JEE Main
+    icon: fas fa-medal
     date: "2019"
-    text: 99.28th percentile among over one million candidates.
-
-coursework:
-  - label: M.Sc., Saarland
-    text: Machine Learning, High-Level Computer Vision, 3D Computer Vision, Image Processing and Computer Vision, Computer Graphics, Monte Carlo Ray Tracing, Classical Concepts of Computer Vision and Computer Graphics in the Neural Age, Advanced Topics in Neural Rendering and Reconstruction
-  - label: B.E., BITS Pilani
-    text: Deep Learning, Computational Learning Theory, Optimization, Linear Algebra, Probability and Statistics, Graphs and Networks, Digital Signal Processing
+    summary: 99.28th percentile among over one million candidates.
 
 skills:
-  - label: Programming and Tools
+  - icon: fas fa-code
+    label: Code
     text: Python, C++, MATLAB, Slurm, Docker, Git, Linux, Blender
-  - label: ML and Simulation
+  - icon: fas fa-brain
+    label: ML & Sim
     text: PyTorch, PyTorch Lightning, Hydra, Weights & Biases, Isaac Gym, MuJoCo
-  - label: Languages
+  - icon: fas fa-language
+    label: Languages
     text: English (C2), German (A2)

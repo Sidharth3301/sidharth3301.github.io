@@ -1,24 +1,19 @@
 {%- for e in include.items -%}
-<div class="cv-entry">
-  <div class="cv-entry-head">
-    <div class="cv-entry-title">
-      {{ e.title }}
-      {%- for l in e.links %} <a class="cv-link" href="{{ l.url }}">[{{ l.name }}]</a>{% endfor -%}
+<div class="cv-item">
+  <div class="cv-icon"><i class="{{ e.icon | default: 'fas fa-circle' }}"></i></div>
+  <div class="cv-body">
+    <div class="cv-head">
+      <div class="cv-title">
+        <strong>{{ e.title }}</strong>
+        {%- if e.role %}<span class="cv-role">{{ e.role }}</span>{% endif -%}
+        {%- for l in e.links %}<a class="cv-ext" href="{{ l.url }}" aria-label="link"><i class="{{ l.icon }}"></i></a>{% endfor -%}
+      </div>
+      <div class="cv-meta">
+        {%- if e.location %}<span><i class="fas fa-map-marker-alt"></i> {{ e.location }}</span>{% endif -%}
+        <span><i class="far fa-calendar"></i> {{ e.date }}</span>
+      </div>
     </div>
-    {%- if e.location %}<div class="cv-entry-meta">{{ e.location }}</div>{% endif %}
+    <p class="cv-summary">{{ e.summary }}</p>
   </div>
-  {%- if e.role or e.date %}
-  <div class="cv-entry-head cv-entry-sub">
-    <div>{{ e.role }}</div>
-    <div class="cv-entry-meta">{{ e.date }}</div>
-  </div>
-  {%- endif %}
-  {%- if e.details %}
-  <ul class="cv-details">
-    {%- for d in e.details %}
-    <li>{% if forloop.first and e.topic %}<strong>{{ e.topic }}.</strong> {% endif %}{{ d }}</li>
-    {%- endfor %}
-  </ul>
-  {%- endif %}
 </div>
 {%- endfor -%}
